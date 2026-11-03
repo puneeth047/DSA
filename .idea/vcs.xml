@@ -3,6 +3,7 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Arrays" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Binary Search" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/Strings" vcs="Git" />
   </component>
 </project>
