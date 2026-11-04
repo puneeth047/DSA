@@ -1,32 +1,41 @@
-import java.util.*;
-class Node{
+import java.util.Scanner;
+
+
+class PrintNode {
     int data;
-    Node next;
-    Node(int new_data){
-        this.data = new_data;
-        this.next = null;
+    PrintNode next;
+
+    PrintNode(int data) {
+        this.data = data;
     }
 }
 
-public class PrintLL{
-    public static void main(String[] args){
+public class PrintLL {
+    public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        Node head = new Node(1);
-        int num;
-        Node temp = head;
 
-        System.out.println("Enter number of n: ");
+        System.out.print("Enter number of elements: ");
         int n = sc.nextInt();
-        System.out.println("Enter "+ n +" values : ");
-        for(int i=0;i<n-1;i++){
-            num = sc.nextInt();
-            temp.next = new Node(num);
+
+        if (n <= 0) {
+            System.out.println("The list is empty.");
+            return;
+        }
+
+        System.out.println("Enter " + n + " values:");
+        PrintNode head = new PrintNode(sc.nextInt());
+        PrintNode temp = head;
+
+        for (int i = 1; i < n; i++) {
+            temp.next = new PrintNode(sc.nextInt());
             temp = temp.next;
         }
+
         temp = head;
-        for(int i=0;i<n-1;i++){
-            System.out.print(temp.data+" ");
+        while (temp != null) {
+            System.out.print(temp.data + " ");
             temp = temp.next;
         }
+        System.out.println();
     }
 }

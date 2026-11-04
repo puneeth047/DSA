@@ -1,54 +1,57 @@
 import java.util.Scanner;
-class Node{
-    int data;
-    Node next;
 
-    public Node(int data) {
+class MiddleNode {
+    int data;
+    MiddleNode next;
+
+    public MiddleNode(int data) {
         this.data = data;
-        this.next = null;
     }
 }
 
 public class Middle {
-    public static void main(String[] args){
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
         System.out.print("Enter number of elements: ");
-        Scanner sc=new Scanner(System.in);
-        int n=sc.nextInt();
-        int[] arr=new int[n];
+        int n = sc.nextInt();
+
+        if (n <= 0) {
+            System.out.println("The list must contain at least one element.");
+            return;
+        }
+
+        int[] arr = new int[n];
         System.out.print("Enter array elements to convert into linked list: ");
-        for(int i=0;i<n;i++){
+        for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-        Node h = head(arr,n);
-        mid(h);
 
+        MiddleNode head = buildList(arr);
+        mid(head);
     }
-    public static Node head(int[] arr,int n){
-        Node head = new Node(arr[0]);
-        Node temp = head;
-        for(int i=1;i<n;i++){
-            temp.next = new Node(arr[i]);
-            temp = temp.next;
 
+    public static MiddleNode buildList(int[] arr) {
+        MiddleNode head = new MiddleNode(arr[0]);
+        MiddleNode temp = head;
+
+        for (int i = 1; i < arr.length; i++) {
+            temp.next = new MiddleNode(arr[i]);
+            temp = temp.next;
         }
+
         return head;
     }
-    public  static void  mid(Node head){
-        if(head==null){
-            return ;
-        }
-        int n=0,cnt=1;
-        Node temp=head;
-        while(temp!=null){
-            n++;
-            temp=temp.next;
-        }
-        temp=head;
-        while(cnt!=(n/2 + 1)){
-            temp=temp.next;
-            cnt++;
 
+    public static void mid(MiddleNode head) {
+        MiddleNode slow = head;
+        MiddleNode fast = head;
+
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
         }
-        System.out.println("Middle Element is : "+temp.data);
+
+        System.out.println("Middle Element is: " + slow.data);
     }
 }
