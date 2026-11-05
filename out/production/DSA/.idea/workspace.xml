@@ -27,61 +27,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="8.945840559389864E-11" />
-      <entry key="MS500" value="0.010652882278581912" />
-      <entry key="S2" value="0.5576040154702981" />
-      <entry key="S5" value="1.7717267314397789" />
-      <entry key="S10" value="2.9831830751218593" />
-      <entry key="S30" value="5.894228954592122" />
-      <entry key="S60" value="10.569574297153109" />
-      <entry key="M2" value="19.513001725301706" />
-      <entry key="M5" value="39.15580028299421" />
-      <entry key="M10" value="60.805295426733956" />
-      <entry key="M15" value="79.37969716936577" />
-      <entry key="M30" value="138.94375252440094" />
-      <entry key="H1" value="285.9128929975456" />
-      <entry key="H2" value="640.55109284019" />
-      <entry key="H4" value="1178.750310568379" />
-      <entry key="D1" value="2190.9183631764454" />
-      <entry key="W1" value="2459.5113059955133" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000004397863222" />
+      <entry key="S2" value="1.055014192520067" />
+      <entry key="S5" value="1.6953947045101514" />
+      <entry key="S10" value="2.666736634850427" />
+      <entry key="S30" value="4.408547750526919" />
+      <entry key="S60" value="5.885390057513851" />
+      <entry key="M2" value="7.560890775347329" />
+      <entry key="M5" value="9.650534208847349" />
+      <entry key="M10" value="15.810643877169365" />
+      <entry key="M15" value="26.803914215692437" />
+      <entry key="M30" value="73.89121668669063" />
+      <entry key="H1" value="203.68560154490558" />
+      <entry key="H2" value="536.9897911720103" />
+      <entry key="H4" value="1079.1954141285817" />
+      <entry key="D1" value="2166.257070598158" />
+      <entry key="W1" value="2464.752119342301" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000008812166958" />
-      <entry key="S5" value="1.0037910438397442" />
-      <entry key="S10" value="1.0640361274011596" />
-      <entry key="S30" value="1.537245515971815" />
-      <entry key="S60" value="2.117209834206095" />
-      <entry key="M2" value="3.1040289028951564" />
-      <entry key="M5" value="6.0865324708116155" />
-      <entry key="M10" value="9.788738826316223" />
-      <entry key="M15" value="12.16374738220917" />
-      <entry key="M30" value="17.32039479904061" />
-      <entry key="H1" value="28.909436008804565" />
-      <entry key="H2" value="53.96400054509724" />
-      <entry key="H4" value="86.97527931505468" />
-      <entry key="D1" value="141.9000893107554" />
-      <entry key="W1" value="155.56357036814939" />
+      <entry key="MS100" value="3.8660211178870234E-16" />
+      <entry key="MS500" value="8.268997191040303E-4" />
+      <entry key="S2" value="0.1695755409354941" />
+      <entry key="S5" value="0.4917800640804874" />
+      <entry key="S10" value="0.7067475123837124" />
+      <entry key="S30" value="1.1285860504594254" />
+      <entry key="S60" value="1.7112381195325987" />
+      <entry key="M2" value="2.4482993381458638" />
+      <entry key="M5" value="3.2869193124409426" />
+      <entry key="M10" value="4.507992859626106" />
+      <entry key="M15" value="6.234566365536204" />
+      <entry key="M30" value="11.734625676973437" />
+      <entry key="H1" value="23.425813248126726" />
+      <entry key="H2" value="48.28249435457192" />
+      <entry key="H4" value="82.80231898947024" />
+      <entry key="D1" value="143.5877382072323" />
+      <entry key="W1" value="159.198921093155" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.187930654359299E-7" />
-      <entry key="MS500" value="0.0650605980850493" />
-      <entry key="S2" value="0.9121029215336329" />
-      <entry key="S5" value="2.2698849112943447" />
-      <entry key="S10" value="3.6503958282043762" />
-      <entry key="S30" value="7.173657275952846" />
-      <entry key="S60" value="12.486529553291804" />
-      <entry key="M2" value="22.459509155174803" />
-      <entry key="M5" value="45.131655508715504" />
-      <entry key="M10" value="70.51175741401978" />
-      <entry key="M15" value="91.47588324735977" />
-      <entry key="M30" value="156.21468659896954" />
-      <entry key="H1" value="314.778951219183" />
-      <entry key="H2" value="694.4728579343773" />
-      <entry key="H4" value="1265.690535443975" />
-      <entry key="D1" value="2332.8086223609234" />
-      <entry key="W1" value="2615.073327690711" />
+      <entry key="MS100" value="1.3153299634041046E-8" />
+      <entry key="MS500" value="0.02665109350030193" />
+      <entry key="S2" value="0.5409299523057264" />
+      <entry key="S5" value="1.6657147585631205" />
+      <entry key="S10" value="2.9756699384213525" />
+      <entry key="S30" value="5.314457074446425" />
+      <entry key="S60" value="7.436444113190032" />
+      <entry key="M2" value="9.899297423348525" />
+      <entry key="M5" value="12.87985479206115" />
+      <entry key="M10" value="20.279724899764886" />
+      <entry key="M15" value="33.00301569757586" />
+      <entry key="M30" value="85.59222781790457" />
+      <entry key="H1" value="227.0765035082221" />
+      <entry key="H2" value="585.2347472439778" />
+      <entry key="H4" value="1161.964533397383" />
+      <entry key="D1" value="2309.8348991454886" />
+      <entry key="W1" value="2623.9494611516366" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,36 +96,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.CombinationSum3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LowerBound.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SearchIn2DMat1.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.SearchInsertPosition.executor&quot;: &quot;Run&quot;,
-    &quot;Application.UpperBound.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/puneeth/DSA&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.air.settings.ai.providers&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Add2SquareMatrices.executor": "Run",
+    "Application.CombinationSum3.executor": "Run",
+    "Application.LowerBound.executor": "Run",
+    "Application.SearchIn2DMat1.executor": "Debug",
+    "Application.SearchInsertPosition.executor": "Run",
+    "Application.UpperBound.executor": "Run",
+    "Application.identicalMatrices.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/puneeth/DSA",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.intellij.air.settings.ai.providers",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
-  <component name="RunManager">
+}]]></component>
+  <component name="RunManager" selected="Application.Add2SquareMatrices">
+    <configuration name="Add2SquareMatrices" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Matrix.Add2SquareMatrices" />
+      <module name="DSA" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Matrix.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="CombinationSum3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Recursion.CombinationSum3" />
       <module name="DSA" />
@@ -139,8 +154,23 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="identicalMatrices" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Matrix.identicalMatrices" />
+      <module name="DSA" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Matrix.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Add2SquareMatrices" />
+        <item itemvalue="Application.identicalMatrices" />
         <item itemvalue="Application.CombinationSum3" />
       </list>
     </recent_temporary>
