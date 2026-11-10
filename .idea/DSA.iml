@@ -6,6 +6,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Bit Manipulation" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Collections" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Maths" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Sorting" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
