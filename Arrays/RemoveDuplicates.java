@@ -18,7 +18,7 @@ public class RemoveDuplicates {
         // code here
         ArrayList<Integer> ans = new ArrayList<>();
 
-        HashSet<Integer> set = new HashSet<>();
+        SetColl<Integer> set = new SetColl<>();
 
         for(int i=0;i<arr.length;i++){
             set.add(arr[i]);
