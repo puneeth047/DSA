@@ -10,5 +10,11 @@ public class Mapp {
         map.put("Two",2);
 
         System.out.println("Map after adding elements: "+map);
+
+        System.out.println(map.get("One"));
+        System.out.println(map.get("Two"));
+
+
+
     }
 }
