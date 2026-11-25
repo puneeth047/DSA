@@ -10,7 +10,7 @@ public class PowerOfTwo {
     public static boolean isPowerOf2(int n) {
         // code here
         if( n<=0 ) return false;
-        if ( (n & (n-1) )== 0) {
+        if ( (n & (n-1) )== 0) { // n and n-1 = 0 -> only 1 set bit in the given number 
 
             return true;
         }
