@@ -13,6 +13,9 @@ public class DirectionOrigin {
 
     }
     public static boolean judgeCircle(String moves) {
+        /* Time complexity - O(N)
+            we need to do traversal every character of string */
+
         // keep count of every letter U,L,D,R
         int cntu=0;
         int cntl=0;
