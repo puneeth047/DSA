@@ -10,5 +10,13 @@ public class Methods {
         list.add(40);
         System.out.println("List - "+list);
 
+        System.out.println("size of linkedlist : "+list.size());
+
+        System.out.println("List - "+list);
+        System.out.println("After removing 30: "+list.remove(2));
+        System.out.println("List - "+list);
+
+        System.out.println("Get at ind 2 : "+list.get(2));
+
     }
 }
