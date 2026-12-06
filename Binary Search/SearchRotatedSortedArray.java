@@ -1,6 +1,7 @@
 import java.util.*;
 
 public class SearchRotatedSortedArray { // case 1 : without duplicates
+    // Brute force approach : Linear search with O(N) time complexity
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
 
@@ -18,7 +19,7 @@ public class SearchRotatedSortedArray { // case 1 : without duplicates
         int num = search(ar,target);
         System.out.println("Result: "+num);
     }
-    public static int search(int[] nums, int target) {
+    public static int search(int[] nums, int target) { // optimal solution Binary Search with O(logN) TC
         int l = 0;
         int r = nums.length-1;
         if( r==0 && nums[0]==target) return 0;
