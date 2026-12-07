@@ -17,7 +17,7 @@ public class SearchInsertPosition {
         System.out.println("Result: "+num);
 
     }
-    public static int lowerBound(int[] arr, int target) {
+    public static int lowerBound(int[] arr, int target) { // TC - O(logN)
         // code here
         int n = arr.length;
 
