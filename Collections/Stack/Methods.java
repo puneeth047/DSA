@@ -23,8 +23,6 @@ public class Methods {
 
         System.out.println("Stack size : "+st.size());
 
-        st.
-
         
 
 
